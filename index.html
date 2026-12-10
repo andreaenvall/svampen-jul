@@ -120,7 +120,7 @@ footer{margin-top:22px;font-size:13px;opacity:.7}
   <button id="replay">🔁 Lyssna igen</button>
   <footer>God jul önskar Svampen 🐶🍄</footer>
 </main>
-<audio id="audio" src="svampen_eleven_kvinna_v2.mp3" preload="auto" playsinline></audio>
+<audio id="audio" src="svampen_eleven_kvinna.mp3" preload="auto" playsinline></audio>
 <script>
 (function(){
  // snow
@@ -134,7 +134,7 @@ footer{margin-top:22px;font-size:13px;opacity:.7}
   requestAnimationFrame(loop)})();
  var a=document.getElementById('audio'),b=document.body,ps=[].slice.call(document.querySelectorAll('#poem p'));
  // line times (s) matched to the recording
- var T=[2.4,7.1,11.9,15.7,20.2,23.0,26.5,29.4];
+ var T=[2.5,6.9,10.3,14.4,19.6,22.0,25.5,28.7];
  var timers=[];
  function reveal(){timers.forEach(clearTimeout);timers=[];ps.forEach(function(p){p.classList.remove('show')});
   T.forEach(function(t,i){timers.push(setTimeout(function(){ps[i].classList.add('show')},t*1000))});}
@@ -151,7 +151,7 @@ footer{margin-top:22px;font-size:13px;opacity:.7}
  document.getElementById('gift').addEventListener('click',function(){
   if(b.classList.contains('open'))return;
   b.classList.remove('closed');b.classList.add('open');play();confetti();setTimeout(confetti,500);
-  setTimeout(function(){b.classList.add("done")},37000);
+  setTimeout(function(){b.classList.add("done")},36000);
  });
  document.getElementById('replay').addEventListener('click',function(){play();confetti()});
 })();
